@@ -1,0 +1,52 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ll_request_item"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <ImageView
+        android:id="@+id/ic_delivery_type"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:padding="3dp"
+        android:layout_marginEnd="8dp"
+        android:src="@drawable/package_ic" />
+
+    <!--    <ImageView-->
+    <!--        android:id="@+id/ic_special_request"-->
+    <!--        android:layout_width="30dp"-->
+    <!--        android:layout_height="30dp"-->
+    <!--        android:layout_gravity="center"-->
+    <!--        android:layout_marginEnd="8dp"-->
+    <!--        android:src="@drawable/star_filled" />-->
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_request_contents"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Order Contents"
+            android:textStyle="bold"
+            android:textSize="17sp"/>
+
+        <TextView
+            android:id="@+id/tv_request_weight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Order Weight" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_request_age"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"/>
+
+</LinearLayout>

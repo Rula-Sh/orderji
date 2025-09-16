@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<!--    all views had the ignore option of visualLintBounds due to a warning that it is partially hidden in the layout-->
+
+    <View
+        android:id="@+id/circle2"
+        android:layout_width="700dp"
+        android:layout_height="600dp"
+        android:background="@drawable/circle2"
+        android:translationX="-310dp"
+        android:translationY="-420dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_editor_absoluteX="-20dp"
+        tools:layout_editor_absoluteY="-380dp"
+        tools:ignore="VisualLintBounds" />
+
+    <View
+        android:id="@+id/circle1"
+        android:layout_width="700dp"
+        android:layout_height="500dp"
+        android:background="@drawable/circle1"
+        android:translationX="-330dp"
+        android:translationY="-340dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_editor_absoluteX="-15dp"
+        tools:layout_editor_absoluteY="-310dp"
+        tools:ignore="VisualLintBounds" />
+
+    <View
+        android:id="@+id/circle3"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:background="@drawable/circle2"
+        android:translationX="-50dp"
+        android:translationY="190dp"
+        app:layout_constraintStart_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="VisualLintBounds" />
+
+    <View
+        android:id="@+id/circle4"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:background="@drawable/circle2"
+        android:translationX="-30dp"
+        android:translationY="330dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="VisualLintBounds" />
+
+    <View
+        android:id="@+id/circle5"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="636dp"
+        android:background="@drawable/circle2"
+        android:translationX="150dp"
+        android:translationY="50dp"
+        app:layout_constraintEnd_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        tools:ignore="VisualLintBounds" />
+
+    <View
+        android:id="@+id/circle7"
+        android:layout_width="250dp"
+        android:layout_height="200dp"
+        android:layout_marginStart="252dp"
+        android:layout_marginTop="488dp"
+        android:background="@drawable/circle2"
+        android:translationX="110dp"
+        android:translationY="115dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        tools:ignore="VisualLintBounds" />
+
+    <View
+        android:id="@+id/circle6"
+        android:layout_width="200dp"
+        android:layout_height="150dp"
+        android:layout_marginEnd="0dp"
+        android:layout_marginBottom="0dp"
+        android:background="@drawable/circle1"
+        android:translationX="70dp"
+        android:translationY="80dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        tools:ignore="VisualLintBounds" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

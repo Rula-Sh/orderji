@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:enableOnBackInvokedCallback="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/driver_ic"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/driver_ic_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Driver"
+        tools:targetApi="31">
+        <activity
+            android:name=".CustomerCreateOrder"
+            android:exported="false" />
+        <activity
+            android:name=".CustomerOrderDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CustomerHomePage"
+            android:exported="false" />
+        <activity
+            android:name=".AdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DeliveryDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Splash"
+            android:exported="false"/>
+        <activity
+            android:name=".DriverHomePage"
+            android:exported="true"
+            android:noHistory="false" />
+        <activity
+            android:name=".SignIn"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+        <activity
+            android:name=".ForgotPass"
+            android:exported="false" />
+        <activity
+            android:name=".CustomerSignUp"
+            android:exported="false" />
+        <activity
+            android:name=".CustomerViewDriverProfile"
+            android:exported="false" />
+        <activity
+            android:name=".ApplyingDriverSignUp"
+            android:exported="false" />
+        <activity
+            android:name=".DriverSubmitSignUp"
+            android:exported="false"
+            android:noHistory="true" />
+        <activity
+            android:name=".SingleNotificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Settings"
+            android:exported="false" />
+        <activity
+            android:name=".AdminViewJobApplicationDetails"
+            android:exported="false" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_maps_api_key" />
+    </application>
+
+</manifest>

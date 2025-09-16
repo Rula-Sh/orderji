@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Border Layer -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFF"/> <!-- Border Color -->
+            <size android:width="150dp" android:height="150dp"/>
+        </shape>
+    </item>
+
+    <!-- Image Layer -->
+    <item android:gravity="center">
+        <bitmap
+            android:src="@drawable/def_no_image"
+        android:tileMode="disabled"
+        android:gravity="center" />
+    </item>
+</layer-list>

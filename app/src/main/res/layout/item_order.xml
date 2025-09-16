@@ -1,0 +1,62 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <ImageView
+        android:id="@+id/ic_order"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:padding="3dp"
+        android:layout_marginEnd="8dp"
+        android:src="@drawable/package_ic" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Content: "
+                android:textStyle="bold" />
+
+            <TextView
+            android:id="@+id/tv_order_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="order contents "
+            android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_delivery_weight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="order weight" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_order_age"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"/>
+
+
+<!--    <ImageView-->
+<!--        android:id="@+id/image_view_cancel_order"-->
+<!--        android:layout_width="30dp"-->
+<!--        android:layout_height="30dp"-->
+<!--        android:contentDescription="@string/cancel_order"-->
+<!--        android:src="@drawable/delete_icon" />-->
+
+</LinearLayout>

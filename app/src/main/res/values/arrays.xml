@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="order_contents">
+        <item>Customer</item>
+        <item>Gifts</item>
+        <item>Takeout</item>
+        <item>Clothes</item>
+        <item>Groceries</item>
+        <item>Documents</item>
+        <item>Equipment</item>
+        <item>Electronics</item>
+        <item>Home Essentials</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="order_contents_images_names">
+        <item>customer_icon</item>
+        <item>gift_icon</item>
+        <item>takeout_icon</item>
+        <item>clothes_icon</item>
+        <item>grocery_icon</item>
+        <item>documents_icon</item>
+        <item>equipment_icon</item>
+        <item>electronic_devices_icon1</item>
+        <item>home_essentials_icon</item>
+        <item>other_box_icon</item>
+    </string-array>
+
+    <string-array name="order_weight">
+        <item>Select Order Weight</item>
+        <item> &lt; 2kg </item>
+        <item> 2kg -5kg</item>
+        <item> 5kg -10kg</item>
+        <item> &gt; 10kg</item>
+    </string-array>
+
+    <string-array name="delivery_type">
+        <item>Select Delivery Type</item>
+        <item>Standard Delivery (2–5 days)</item>
+        <item>Express Delivery  (1–2 days)</item>
+        <item>Same-Day Delivery (today)</item>
+        <item>Next-Day Delivery (tomorrow)</item>
+        <item>Overnight Delivery (tonight)</item>
+        <item>Scheduled Delivery (set time)</item>
+    </string-array>
+
+    <string-array name="delivery_type_images_names">
+        <item></item>
+        <item>standard_delivery_icon</item>
+        <item>express_delivery_icon</item>
+        <item>same_day_delivery_icon</item>
+        <item>next_day_delivery_icon</item>
+        <item>overnight_delivery_icon</item>
+        <item>scheduled_delivery_icon</item>
+    </string-array>
+
+    <string-array name="experience_years">
+        <item>no experience</item>
+        <item>1 year</item>
+        <item>2 years</item>
+        <item>3 years</item>
+        <item>4 years</item>
+        <item>5 years</item>
+        <item>6 – 10 years</item>
+        <item>11 – 20 years</item>
+        <item>20+ years</item>
+    </string-array>
+
+    <string-array name="vehicle_types_list">
+        <item>Bicycle</item>
+        <item>Motorcycle</item>
+        <item>Electric Vehicle</item>
+        <item>Hybrid Vehicle</item>
+        <item>Taxi</item>
+        <item>Sedan</item>
+        <item>Hatchback</item>
+        <item>Sport Utility Vehicle</item>
+        <item>Pickup Truck</item>
+        <item>Van</item>
+        <item>Minivan</item>
+        <item>Bus</item>
+        <item>Delivery Truck</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="vehicle_type_image_names">
+        <item>bicycle_icon</item>
+        <item>motorcycle_icon</item>
+        <item>electric_car_icon</item>
+        <item>hybrid_car_icon</item>
+        <item>taxi_icon</item>
+        <item>sedan_icon</item>
+        <item>hatchback_icon</item>
+        <item>suv_icon</item>
+        <item>pickup_truck_icon</item>
+        <item>van_icon</item>
+        <item>mini_van_icon</item>
+        <item>bus_icon</item>
+        <item>delivery_truck_icon</item>
+        <item>def_car_icon</item>
+    </string-array>
+
+    <string-array name="vehicle_maker_list">
+        <item>Ford</item>
+        <item>Toyota</item>
+        <item>Chevrolet</item>
+        <item>Honda</item>
+        <item>BMW</item>
+        <item>Mercedes-Benz</item>
+        <item>Nissan</item>
+        <item>Volkswagen</item>
+        <item>Audi</item>
+        <item>Hyundai</item>
+        <item>Kia</item>
+        <item>Subaru</item>
+        <item>Volvo</item>
+        <item>Tesla</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="vehicle_maker_logos">
+        <item>ford_logo</item>
+        <item>toyota_logo</item>
+        <item>chevrolet_logo</item>
+        <item>honda_logo</item>
+        <item>bmw_logo</item>
+        <item>mercedes_benz_logo</item>
+        <item>nissan_logo</item>
+        <item>volkswagen_logo</item>
+        <item>audi_logo</item>
+        <item>hyundai_logo</item>
+        <item>kia_logo</item>
+        <item>subaru_logo</item>
+        <item>volvo_logo</item>
+        <item>tesla_logo</item>
+        <item>def_car_icon</item>
+    </string-array>
+
+    <string-array name="ford_models">
+        <item>F-150</item>
+        <item>Mustang</item>
+        <item>Explorer</item>
+        <item>Fusion</item>
+        <item>Focus</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="toyota_models">
+        <item>Camry</item>
+        <item>Corolla</item>
+        <item>RAV4</item>
+        <item>Tacoma</item>
+        <item>Prius</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="chevrolet_models">
+        <item>Silverado</item>
+        <item>Malibu</item>
+        <item>Equinox</item>
+        <item>Impala</item>
+        <item>Traverse</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="honda_models">
+        <item>Civic</item>
+        <item>Accord</item>
+        <item>CR-V</item>
+        <item>Fit</item>
+        <item>Odyssey</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="bmw_models">
+        <item>3 Series</item>
+        <item>5 Series</item>
+        <item>X5</item>
+        <item>X3</item>
+        <item>7 Series</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="mercedes_benz_models">
+        <item>C-Class</item>
+        <item>E-Class</item>
+        <item>GLC</item>
+        <item>GLE</item>
+        <item>S-Class</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="nissan_models">
+        <item>Altima</item>
+        <item>Sentra</item>
+        <item>Rogue</item>
+        <item>Murano</item>
+        <item>Maxima</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="volkswagen_models">
+        <item>Jetta</item>
+        <item>Passat</item>
+        <item>Tiguan</item>
+        <item>Golf</item>
+        <item>Atlas</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="audi_models">
+        <item>A4</item>
+        <item>A6</item>
+        <item>Q5</item>
+        <item>Q7</item>
+        <item>A3</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="hyundai_models">
+        <item>Elantra</item>
+        <item>Sonata</item>
+        <item>Tucson</item>
+        <item>Santa Fe</item>
+        <item>Accent</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="kia_models">
+        <item>Optima</item>
+        <item>Sorento</item>
+        <item>Sportage</item>
+        <item>Rio</item>
+        <item>Forte</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="subaru_models">
+        <item>Impreza</item>
+        <item>Forester</item>
+        <item>Outback</item>
+        <item>Legacy</item>
+        <item>Crosstrek</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="volvo_models">
+        <item>XC90</item>
+        <item>XC60</item>
+        <item>S60</item>
+        <item>V60</item>
+        <item>XC40</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="tesla_models">
+        <item>Model S</item>
+        <item>Model 3</item>
+        <item>Model X</item>
+        <item>Model Y</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="vehicle_years">
+        <item>2024</item>
+        <item>2023</item>
+        <item>2022</item>
+        <item>2021</item>
+        <item>2020</item>
+        <item>2019</item>
+        <item>2018</item>
+        <item>2017</item>
+        <item>2016</item>
+        <item>2015</item>
+        <item>2014</item>
+        <item>2013</item>
+        <item>2012</item>
+        <item>2011</item>
+        <item>2010</item>
+        <item>2009</item>
+        <item>2008</item>
+        <item>2007</item>
+        <item>2006</item>
+        <item>2005</item>
+        <item>2004</item>
+        <item>2003</item>
+        <item>2002</item>
+        <item>2001</item>
+        <item>2000</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="language">
+        <item>English</item>
+        <item>Arabic</item>
+    </string-array>
+
+    <string-array name="color_blindness">
+        <item>none</item>
+        <item>Red</item>
+        <item>Green</item>
+        <item>Blue-Yellow</item>
+    </string-array>
+
+</resources>

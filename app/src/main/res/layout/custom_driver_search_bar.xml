@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="10dp">
+
+    <SearchView
+        android:id="@+id/search_view_map"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/bg_search_view"
+        android:iconifiedByDefault="false"
+        android:paddingStart="0dp"
+        android:paddingEnd="55dp"
+        android:queryHint="Search..."
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp">
+
+        <ImageView
+            android:id="@+id/ic_google_maps"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_marginEnd="10dp"
+            android:contentDescription="@string/open_google_maps_icon"
+            android:src="@drawable/google_maps_icon" />
+
+        <ImageView
+            android:id="@+id/ic_map_type"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:contentDescription="@string/three_dots_icon"
+            android:src="@drawable/three_dots_icon" />
+        <!-- the three dots icon is called ellipsis -->
+
+    </LinearLayout>
+
+</RelativeLayout>

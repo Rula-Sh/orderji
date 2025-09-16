@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:viewportWidth="1440"
+    android:viewportHeight="590"
+    android:width="1440dp"
+    android:height="590dp">
+    <group
+        android:rotation="-180"
+        android:pivotX="720"
+        android:pivotY="300">
+        <path
+            android:pathData="M0 600L0 225C148.42857142857142 180.96428571428572 296.85714285714283 136.92857142857144 404 121C511.14285714285717 105.07142857142857 577.0000000000001 117.25000000000003 695 163C812.9999999999999 208.74999999999997 983.1428571428571 288.07142857142856 1116 304C1248.857142857143 319.92857142857144 1344.4285714285716 272.4642857142857 1440 225L1440 600L0 600Z"
+            android:fillColor="#7A3FE5" />
+    </group>
+</vector>

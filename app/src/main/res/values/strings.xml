@@ -1,0 +1,197 @@
+<resources>
+    <!-- there are reused strings from other activities -->
+    <string name="app_name">Driver</string>
+    <!-- Sign In -->
+    <string name="sign_in">Sign In</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="don_t_have_an_account">"Don\'t have an account? "</string>
+    <string name="sign_up_exclamation_mark">Sign Up!</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_your_n_password">Forgot Your \n Password?</string>
+    <string name="enter_your_email_to_reset_your_password">Enter your email to reset your password.</string>
+    <string name="email">Email</string>
+    <string name="send">Send</string>
+
+    <!-- ______________________________________ Customer ______________________________________ -->
+
+    <!-- Sign Up-->
+    <string name="sign_up">Sign Up</string>
+    <string name="full_name">Full Name</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="phone_num">Phone Num</string>
+    <string name="iban">IBAN</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="iban_optional">IBAN (Optional)</string>
+    <string name="create_account_exclamation_mark">Create Account!</string>
+    <string name="apply_as_a_driver_question">Apply as a Driver?</string>
+
+    <!-- Home Fragment -->
+    <string name="select">Select</string>
+    <string name="view">View</string>
+
+    <!-- Create Order -->
+    <string name="create_order_image">Create order image</string>
+    <string name="driver_colon">Driver:</string>
+    <string name="order_contents_colon">Order Contents:</string>
+    <string name="order_weight_colon">Order Weight:</string>
+    <string name="cost_range">Cost Range</string>
+    <string name="from_colon">From:</string>
+    <string name="to_colon">To:</string>
+    <string name="add_another_delivery_location_button">Add another delivery location button</string>
+    <string name="payment_method_colon">Payment Method:</string>
+    <string name="cash">Cash</string>
+    <string name="online">Online</string>
+    <string name="delivery_description">Delivery Description:</string>
+    <string name="order_description_requests_etc">Order Description, Requests, etc…</string>
+
+    <!-- Orders Fragment -->
+    <string name="pending_orders">Pending Orders</string>
+    <string name="you_don_t_have_any_order_to_deliver">You don\'t have any order to deliver,</string>
+    <string name="create_one">Create One!</string>
+    <string name="active_orders">Active Orders</string>
+
+    <!-- Item Order-->
+    <string name="order_from">"Order from "</string>
+    <string name="first_location">First Location</string>
+    <string name="to">" to "</string>
+    <string name="last_location">Last Location</string>
+    <string name="cancel_order">Cancel Order</string>
+    <string name="description">Description</string>
+
+
+    <string name="delivered_orders">Delivered Orders</string>
+
+
+    <!-- _______________________________________ Driver _______________________________________ -->
+
+    <!-- Sign Up -->
+    <string name="job_application">Job \nApplication</string>
+    <string name="next">Next</string>
+    <string name="submit">Submit</string>
+    <!-- Driver SignUp Fragment1 -->
+    <string name="personal_information">Personal Information</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="location">Location</string>
+    <string name="upload_national_id">Upload National ID</string>
+    <string name="upload_profile_picture">Upload Profile Picture</string>
+    <string name="phone">Phone</string>
+    <string name="browser">Browser</string>
+    <string name="pc">PC</string>
+    <string name="step_image">step image</string>
+    <!-- Driver SignUp Fragment2 -->
+    <string name="driving_experience">Driving experience</string>
+    <string name="years_of_experience">Years of experience</string>
+    <string name="types_of_vehicles_driven">Types of vehicles driven</string>
+    <string name="upload_driver_license">Upload Driver License</string>
+    <string name="vehicle_icon">Vehicle Icon</string>
+    <!-- Driver SignUp Fragment3 -->
+    <string name="vehicle_information">Vehicle Information</string>
+    <string name="vehicle_registration_num">Vehicle Registration Num</string>
+    <string name="upload_vehicle_license">Upload Vehicle License</string>
+    <string name="upload_vehicle_insurance_doc">Upload Vehicle Insurance Doc</string>
+    <string name="vehicle_type">Vehicle Type</string>
+    <string name="vehicle_make">Vehicle Make</string>
+    <string name="vehicle_model">Vehicle Model</string>
+    <string name="vehicle_year">Vehicle Year</string>
+    <string name="upload_inspection_report">Upload Inspection Report</string>
+
+    <!-- Driver Submit Sign Up-->
+    <string name="thank_you_for_contacting_orderji">Thank you for contacting Orderji!</string>
+    <string name="you_will_contact_you_soon_via_email_after_reviewing_your_application">You will contact you soon via email after reviewing your application.</string>
+    <string name="back_to_sign_in_page">Back to Sign In Page</string>
+
+    <!-- Home Page-->
+    <string name="home">Home</string>
+    <string name="alerts">Alerts</string>
+    <string name="orders">Orders</string>
+    <string name="profile">Profile</string>
+    <string name="bell_icon">bell icon</string>
+    <string name="deliveries_icon">deliveries icon</string>
+
+    <!-- Home Fragment -->
+    <string name="three_dots_icon">three dots icon</string>
+    <string name="open_google_maps_icon">open google maps icon</string>
+    <string name="normal_map">Normal map</string>
+    <string name="satellite_map">satellite map</string>
+    <string name="hybrid_map">Hybrid map</string>
+    <string name="terrain_map">Terrain map</string>
+
+    <!-- Notifications Fragment -->
+    <string name="delivery_from">"Delivery From "</string>
+    <string name="no_notifications">No Notifications</string>
+    <string name="delete_notification">Delete Notification</string>
+    <string name="mark_as_read">Mark as Read</string>
+
+    <!-- Deliveries Fragment-->
+    <string name="delivery_contents_colon">Delivery Contents:</string>
+    <string name="active_deliveries">Active Deliveries</string>
+    <string name="no_active_deliveries">No active deliveries</string>
+    <string name="finished_deliveries">Finished Deliveries</string>
+
+    <!-- Profile Fragment -->
+    <string name="name_of_the_driver">Driver name</string>
+    <string name="driver_phone_number">Driver phone number</string>
+    <string name="performance">Performance</string>
+    <string name="details">Details</string>
+    <string name="wavy_image">wavy image</string>
+    <!-- Performance ViewPager-->
+    <string name="today">Today</string>
+    <string name="last_week">Last Week</string>
+    <string name="last_month">Last Month</string>
+    <string name="deliveries">Deliveries</string>
+    <string name="total_earnings">Total Earnings</string>
+    <string name="hours_worked">Hours Worked</string>
+    <string name="dollar_sign">$</string>
+    <string name="_0">0</string>
+    <string name="customers_ratings">Customers Ratings</string>
+    <string name="out_of">out of</string>
+    <string name="delivery_performance_rates">Delivery Performance Rates</string>
+    <string name="acceptance_rate">Acceptance Rate</string>
+    <string name="completion_rate">Completion Rate</string>
+    <string name="on_time_rate">On-time Rate</string>
+    <!-- Details ViewPager -->
+    <string name="employee_information">Employee Information</string>
+    <string name="id_colon">ID:</string>
+    <string name="full_name_colon">Full Name:</string>
+    <string name="email_colon">Email:</string>
+    <string name="phone_num_colon">Phone Num:</string>
+    <string name="birth_date_colon">Birth Date:</string>
+    <string name="location_colon">Location:</string>
+    <string name="iban_colon">IBAN:</string>
+    <string name="job_experience_colon">Job experience:</string>
+    <string name="years">" Years"</string>
+    <string name="vehicle_info_colon">Vehicle Info:</string>
+    <string name="vehicle_reg_n_colon">Vehicle Reg N:</string>
+    <string name="vehicle_license_colon">Vehicle License:</string>
+    <string name="inspection_report_colon">Inspection Report:</string>
+    <string name="none">none</string>
+    <string name="view_image_btn">View Image</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="email_hint">example@gmail.com</string>
+    <string name="_00_0000">00.0000</string>
+    <string name="update_image_btn">update Image</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="arrow_right">arrow right</string>
+    <string name="name">Name</string>
+    <string name="email_or_phone_num">Email or Phone Num</string>
+    <string name="text_size_adjustment">Text Size Adjustment</string>
+    <string name="aa">Aa</string>
+    <string name="apply">Apply</string>
+    <string name="reset">Reset</string>
+    <string name="customer_support_image">customer support image</string>
+    <string name="what_s_on_your_mind">What\'s on your mind?</string>
+    <string name="share_your_thoughts_ideas_or_issues">Share your thoughts, ideas, or issues…</string>
+
+
+    <string name="spinner_item_icon">spinner item icon</string>
+    <!--    <string name="job_experience_colon">Job experience:</string>-->
+</resources>

@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!--     copied: all views had the ignore option of visualLintBounds due to a warning that it is partially hidden in the layout-->
+
+<!--    <View-->
+<!--        android:id="@+id/wavy_light1"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@drawable/wavy_light_purple"-->
+<!--        android:contentDescription="@string/wavy_image"-->
+<!--        android:rotation="120"-->
+<!--        android:scaleX="-2"-->
+<!--        android:scaleY="1.1"-->
+<!--        android:translationX="290dp"-->
+<!--        android:translationY="70dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        tools:layout_editor_absoluteX="100dp" />-->
+
+    <ImageView
+        android:id="@+id/wavy_light1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/wavy_image"
+        android:rotation="120"
+        android:scaleX="-2"
+        android:scaleY="4.9"
+        android:src="@drawable/wavy_light_purple"
+        android:translationX="290dp"
+        android:translationY="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+<!--    <View-->
+<!--        android:id="@+id/wavy_dark1"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@drawable/wavy_dark_purple"-->
+<!--        android:contentDescription="@string/wavy_image"-->
+<!--        android:rotation="122"-->
+<!--        android:scaleX="-2"-->
+<!--        android:scaleY="1.1"-->
+<!--        android:translationX="300dp"-->
+<!--        android:translationY="70dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent" />-->
+
+    <ImageView
+        android:id="@+id/wavy_dark1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/wavy_image"
+        android:rotation="123"
+        android:scaleX="-2"
+        android:scaleY="4.9"
+        android:src="@drawable/wavy_dark_purple"
+        android:translationX="300dp"
+        android:translationY="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+<!--    <View-->
+<!--        android:id="@+id/wavy_light2"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@drawable/wavy_light_purple"-->
+<!--        android:contentDescription="@string/wavy_image"-->
+<!--        android:rotation="302"-->
+<!--        android:scaleX="-1"-->
+<!--        android:scaleY="-0.4"-->
+<!--        android:translationX="130dp"-->
+<!--        android:translationY="235dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent" />-->
+
+    <ImageView
+        android:id="@+id/wavy_light2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/wavy_image"
+        android:rotation="304"
+        android:scaleX="-1"
+        android:scaleY="-1.6"
+        android:src="@drawable/wavy_light_purple"
+        android:translationX="130dp"
+        android:translationY="160dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+<!--    <View-->
+<!--        android:id="@+id/wavy_light3"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@drawable/wavy_light_purple"-->
+<!--        android:contentDescription="@string/wavy_image"-->
+<!--        android:rotation="-40"-->
+<!--        android:scaleX="-1"-->
+<!--        android:scaleY="-0.4"-->
+<!--        android:translationX="0dp"-->
+<!--        android:translationY="350dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent" />-->
+
+
+    <ImageView
+        android:id="@+id/wavy_light3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/wavy_image"
+        android:rotation="-39"
+        android:scaleX="-1"
+        android:scaleY="-1.6"
+        android:src="@drawable/wavy_light_purple"
+        android:translationX="-3dp"
+        android:translationY="270dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+
+<!--        <View-->
+<!--        android:id="@+id/wavy_light2"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@drawable/wavy_dark_purple"-->
+<!--        android:contentDescription="@string/wavy_image"-->
+<!--        android:rotation="302"-->
+<!--        android:scaleX="-1"-->
+<!--        android:scaleY="-0.4"-->
+<!--        android:translationX="140dp"-->
+<!--        android:translationY="245dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent" />-->
+
+
+    <ImageView
+        android:id="@+id/wavy_dark2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/wavy_image"
+        android:rotation="305"
+        android:scaleX="-1"
+        android:scaleY="-1.6"
+        android:src="@drawable/wavy_dark_purple"
+        android:translationX="140dp"
+        android:translationY="170dp"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+
+        <ImageView
+            android:id="@+id/wavy_dark3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/wavy_image"
+            android:scaleX="-1"
+            android:scaleY="-1.6"
+            android:rotation="-40"
+            android:src="@drawable/wavy_dark_purple"
+            android:translationX="9dp"
+            android:translationY="280dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+
+
+    <!-- as a view... this is the position where i can see it on the design -->
+<!--    <View-->
+<!--        android:id="@+id/wavy_dark3"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@drawable/wavy_dark_purple"-->
+<!--        android:contentDescription="@string/wavy_image"-->
+<!--        android:rotation="-40"-->
+<!--        android:scaleX="-1"-->
+<!--        android:scaleY="-0.4"-->
+<!--        android:translationX="10dp"-->
+<!--        android:translationY="360dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"/>-->
+
+    <!-- as a view... this is the position where i can see it on the emulator -->
+<!--    <View-->
+<!--        android:id="@+id/wavy_dark3"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@drawable/wavy_dark_purple"-->
+<!--        android:contentDescription="@string/wavy_image"-->
+<!--        android:rotation="-40"-->
+<!--        android:scaleX="-1"-->
+<!--        android:scaleY="-0.4"-->
+<!--        android:translationX="30dp"-->
+<!--        android:translationY="500dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"/>-->
+
+    <View
+        android:id="@+id/circle1"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/circle2"
+        android:translationX="-40dp"
+        android:translationY="140dp"
+        tools:layout_editor_absoluteX="-20dp"
+        tools:layout_editor_absoluteY="-380dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+<!--    <View-->
+<!--        android:id="@+id/circle01"-->
+<!--        android:layout_width="40dp"-->
+<!--        android:layout_height="40dp"-->
+<!--        android:background="@drawable/circle2"-->
+<!--        android:translationX="-40dp"-->
+<!--        android:translationY="-680dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent" />-->
+
+
+    <View
+        android:id="@+id/circle2"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/circle1"
+        android:translationX="-30dp"
+        android:translationY="200dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+<!--    <View-->
+<!--        android:id="@+id/circle02"-->
+<!--        android:layout_width="20dp"-->
+<!--        android:layout_height="20dp"-->
+<!--        android:background="@drawable/circle1"-->
+<!--        android:translationX="-30dp"-->
+<!--        android:translationY="-650dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent" />-->
+
+    <View
+        android:id="@+id/circle3"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/circle2"
+        android:translationX="-130dp"
+        android:translationY="-310dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <View
+        android:id="@+id/circle4"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/circle1"
+        android:translationX="-110dp"
+        android:translationY="-240dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <View
+            android:id="@+id/circle5"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/circle2"
+            android:translationX="-140dp"
+            android:translationY="-200dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- design on the right top corner-->
+<!--        <View-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:contentDescription="@string/wavy_image"-->
+<!--            android:rotation="42"-->
+<!--            android:scaleX="1"-->
+<!--            android:scaleY="0.4"-->
+<!--            android:background="@drawable/wavy_light_purple"-->
+<!--            android:translationX="95dp"-->
+<!--            android:translationY="-265dp"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent"-->
+<!--            tools:layout_editor_absoluteX="100dp" />-->
+
+
+<!--        <View-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:contentDescription="@string/wavy_image"-->
+<!--            android:rotation="42"-->
+<!--            android:scaleX="1"-->
+<!--            android:scaleY="0.4"-->
+<!--            android:background="@drawable/wavy_dark_purple"-->
+<!--            android:translationX="100dp"-->
+<!--            android:translationY="-275dp"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="parent"-->
+<!--            tools:layout_editor_absoluteX="100dp" />-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="darker_gray">#808080</color>
+    <color name="dark_purple">#7a3fe5</color>
+    <color name="light_purple">#b89bef</color>
+    <color name="very_light_purple">#F2ECFD</color>
+    <color name="trans">#00000000</color>
+    <color name="cyan">#03A9F4</color>
+
+    <color name="notifications">#F4D03F</color>
+    <color name="dark_mode">#7C41CA</color>
+    <color name="language">#4CAF50</color>
+    <color name="accessibility">#13B2C3</color>
+    <color name="privacy_and_terms">#A37361</color>
+    <color name="contact_us">#E6A326</color>
+    <color name="sign_out">#D54E59</color>
+
+    <color name="special_request">#34BF8B07</color>
+
+
+
+</resources>

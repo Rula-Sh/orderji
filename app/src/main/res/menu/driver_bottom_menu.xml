@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/driver_home"
+        android:icon="@drawable/home_icon"
+        android:title="@string/home" />
+
+    <item
+        android:id="@+id/driver_requests"
+        android:icon="@drawable/package_ic2"
+        android:title="Requests" />
+
+    <item
+        android:id="@+id/driver_orders"
+        android:icon="@drawable/deliveries_icon"
+        android:title="@string/deliveries" />
+        <!--android:enabled="false"-->
+
+    <item
+        android:id="@+id/driver_profile"
+        android:icon="@drawable/profile_icon"
+        android:title="@string/profile" />
+
+</menu>
